@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Fetches the macOS/Apple contacts.
 
 #### Params
-
 - **Function** `onProgress`: A function which is called on progress, with the following object:    - progress (information about the progress)
    - contactInfo (information about the contact)
 
